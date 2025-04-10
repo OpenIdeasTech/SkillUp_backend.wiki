@@ -33,3 +33,25 @@
 |-------------|-----------|
 | `spring-boot-starter-test` | Conjunto de ferramentas para testes |
 | `spring-security-test` | Ferramentas para testar endpoints protegidos |
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+└── main/
+    └── java/com/openideastech/
+        └── config/
+        └── controller/
+        └── dto/
+        └── model/
+        └── repository/
+        └── service/
+        └── OpenIdeasTechApplication.java
+    └── resources/
+        └── application-dev.properties
+        └── application.properties
+└── test/java/com/openideastech/
+        └── OpenIdeasTechApplicationTests.java
+└── env.example
+└── pom.xml
+```

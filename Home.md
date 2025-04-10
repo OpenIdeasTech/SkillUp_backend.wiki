@@ -34,6 +34,11 @@
 | `spring-boot-starter-test` | Conjunto de ferramentas para testes |
 | `spring-security-test` | Ferramentas para testar endpoints protegidos |
 
+### Documentação
+| Dependência | Descrição |
+|-------------|-----------|
+| `springdoc-openapi-starter-webmvc-ui` | Ferramenta para documentar e testar APIs REST |
+
 ## 📂 Estrutura do Projeto
 
 ```

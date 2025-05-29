@@ -39,6 +39,8 @@
 |-------------|-----------|
 | `springdoc-openapi-starter-webmvc-ui` | Ferramenta para documentar e testar APIs REST |
 
+<br>
+
 # 📂 Estrutura do Projeto
 
 ```
@@ -60,6 +62,8 @@ src/
 └── env.example
 └── pom.xml
 ```
+
+<br>
 
 # 🏗 Arquitetura em camadas
 
